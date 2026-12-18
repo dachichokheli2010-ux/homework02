@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "price": 2999,
+    "category": "phones",
+    "stock": 5,
+    "createdAt": "2026-12-18T20:28:12.690Z",
+    "updatedAt": "2026-12-18T20:28:12.808Z"
+  }
+]
